@@ -8,7 +8,7 @@ await bubble_sort(input: Array, animate: bool) -> Array: egész számok tömbjé
 Összehasonlítás: minden szomszédos értékpár vizsgálata. Csere: két elem tényleges felcserélése. Bejárás: külső ciklus egy iterációja. Ezek külön mért műveletek, nem CPU-utasítások. A mérési idő a másolást és számlálást is tartalmazza; az animált idő nem alkalmas algoritmusok összehasonlítására.
 Ellenőrzési példák:
 n	rendezett: összehasonlítás / csere	fordított: összehasonlítás / csere
-8|	7 / 0	28 / 28
+8	7 / 0	28 / 28
 50	49 / 0	1225 / 1225
 200	199 / 0	19900 / 19900
 500	499 / 0	124750 / 124750
