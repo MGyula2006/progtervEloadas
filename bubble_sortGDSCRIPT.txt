@@ -1,0 +1,13 @@
+var szamok = [50, 30, 80, 20, 60, 40]
+
+func buborek_rendezes():
+    var n = szamok.size()
+
+    for i in range(n - 1):
+        for j in range(n - 1 - i):
+
+            if szamok[j] > szamok[j + 1]:
+
+                var temp = szamok[j]
+                szamok[j] = szamok[j + 1]
+                szamok[j + 1] = temp
