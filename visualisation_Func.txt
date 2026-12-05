@@ -1,7 +1,0 @@
-var magassag = szamok[i] * 3
-var x = 35 + i * 95
-
-draw_rect(
-    Rect2(x, 380 - magassag, 65, magassag),
-    szin
-)
